@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>بوح</title>
+<script>
+// تحويل الروابط القديمة إلى نفس المسار على الموقع الرسمي
+// مثال: /gift/gift-105/ ← https://bawh-gifts.com/gift-105/
+(function () {
+  var p = location.pathname.replace(/^\/gift(?=\/|$)/, '') || '/';
+  location.replace('https://bawh-gifts.com' + p + location.search + location.hash);
+})();
+</script>
+<style>
+  /* تظهر فقط إن تأخر التحويل */
+  body{font-family:system-ui,sans-serif;text-align:center;padding:48px 20px;color:#555;opacity:0;animation:f .6s ease .8s forwards}
+  @keyframes f{to{opacity:1}}
+  a{color:#9b2c33}
+</style>
+</head>
+<body>
+  <p>جاري نقلك إلى <a href="https://bawh-gifts.com/">بوح</a>...</p>
+</body>
+</html>
